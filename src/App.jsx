@@ -6,6 +6,10 @@ import React from 'react'
 import Navbar from './component/Navbar/Navbar';
 import Hero from './component/Hero/Hero';
 import Cocktails from './component/Cocktails/Cocktails';
+import About from './component/About/About';
+import Art from './component/Art/Art';
+import Menu from './component/Menu/Menu';
+import Contact from './Contact/Contact';
 
 const App = () => {
   return (
@@ -13,6 +17,10 @@ const App = () => {
         <Navbar/>
         <Hero/>
         <Cocktails/>
+        <About/>
+        <Art/>
+        <Menu/>
+        <Contact/>
 
     </main>
   )
